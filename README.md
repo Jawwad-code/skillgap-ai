@@ -1,4 +1,4 @@
-[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-Visit_SkillGap_AI-2563EB?style=for-the-badge)](https://skillgap-ai-mu.vercel.app/)
+[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-Visit_SkillGap_AI-2563EB?style=for-the-badge)](https://skillgap-ai-advisor.netlify.app/)
 
 <p align="center">
   <img src="skillgap-ai-banner.png" alt="SkillGap AI Banner" width="100%">
@@ -34,7 +34,7 @@ The platform uses a **deterministic, rule-based engine** for skill extraction, m
 
 ## 🌐 Live Application
 
-🚀 **[Launch SkillGap AI](https://skillgap-ai-mu.vercel.app/)**
+🚀 **[Launch SkillGap AI](https://skillgap-ai-advisor.netlify.app/)**
 
 ## ✨ Key Features
 
@@ -317,11 +317,11 @@ skillgap-ai/
 
 ## 👩‍💻 Author
 
-**Harshitha C.**
+**Syed Jawwad Ali**
 
-* GitHub: [Harshitha0501](https://github.com/Harshitha0501)
-* Repository: [SkillGap AI](https://github.com/Harshitha0501/skillgap-ai)
-* Live Demo: [Launch SkillGap AI](https://skillgap-ai-mu.vercel.app/)
+* GitHub: [jawwad-code](https://github.com/jawwad-code)
+* Repository: [skillgap-ai](https://github.com/jawwad-code/skillgap-ai)
+* Live Demo: [Launch SkillGap AI](https://skillgap-ai-advisor.netlify.app/)
 
 ---
 
